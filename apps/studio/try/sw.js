@@ -5,14 +5,15 @@
 //
 // It answers byte-range requests (206 Partial Content) like a server, so a
 // long video or recording can be seeked before it has all loaded.
-const CACHE = 'scormcraft-try-v1';
+const CACHE = 'ktzsmartscorm-try-v1';
+const BASE = new URL('.', self.location.href).pathname.replace(/\/$/, '');
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (url.origin !== self.location.origin || e.request.method !== 'GET' || !url.pathname.startsWith('/try/api/')) return;
+  if (url.origin !== self.location.origin || e.request.method !== 'GET' || !url.pathname.startsWith(BASE + '/api/')) return;
   e.respondWith(serve(url.pathname, e.request.headers.get('range')));
 });
 

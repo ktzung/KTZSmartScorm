@@ -160,6 +160,21 @@ pub fn tools() -> Vec<Value> {
             json!({ "file": { "type": "string" } }),
             &["file"],
         ),
+        tool(
+            "course_stats",
+            "Course analytics: scene/slide/block/trigger/variable counts, word count, estimated duration, quiz breakdown, and translation coverage per language.",
+            json!({ "path": path }),
+            &["path"],
+        ),
+        tool(
+            "quiz_batch_add",
+            "Add multiple graded question slides in one atomic operation. Each item in questions takes the same fields as quiz_add (kind, prompt, choices/correctAnswer/answers/pairs/steps, points, name, heading, eyebrow).",
+            placement(json!({
+                "path": path,
+                "questions": { "type": "array", "minItems": 1, "maxItems": 50, "items": { "type": "object" } }
+            })),
+            &["path", "questions"],
+        ),
     ]
 }
 
@@ -188,6 +203,8 @@ pub fn call(name: &str, args: &Value) -> Option<Result<String, String>> {
         "review_copy" => review_copy(args),
         "review_comments" => review_comments(args),
         "export_check" => export_check(s(args, "file")),
+        "course_stats" => course_stats(args),
+        "quiz_batch_add" => quiz_batch_add(args),
         _ => return None,
     })
 }
@@ -335,9 +352,7 @@ fn loc(locale: &str, text: &str) -> Value {
     json!({ (locale): text })
 }
 
-fn quiz_add(args: &Value) -> Result<String, String> {
-    let f = Target::at(s(args, "path")?)?;
-    let c = f.load()?;
+fn build_quiz_slide(c: &Course, args: &Value, q_num: usize) -> Result<Slide, String> {
     let locale = c.metadata.language.as_str().to_owned();
     let l = locale.as_str();
     let prompt = s(args, "prompt")?;
@@ -410,8 +425,7 @@ fn quiz_add(args: &Value) -> Result<String, String> {
         }
         other => return Err(format!("unknown kind {other:?}")),
     }
-    let (scene, index) = placement(&c, args)?;
-    let name = opt(args, "name").map(str::to_owned).unwrap_or_else(|| format!("Question {}", c.slides().filter(|x| matches!(x.kind, scormcraft_core::schema::SlideKind::Quiz { .. })).count() + 1));
+    let name = opt(args, "name").map(str::to_owned).unwrap_or_else(|| format!("Question {q_num}"));
     let base: Slide = serde_json::from_value(json!({ "id": Id::new().to_string(), "name": name, "type": "quiz", "question": q }))
         .map_err(|e| format!("not a valid question: {e}"))?;
     // The question itself is in the player's question panel; the slide gets a heading beside it.
@@ -428,9 +442,124 @@ fn quiz_add(args: &Value) -> Result<String, String> {
         lead: Some(text_block(l, lead, 20.0, "400")),
         ..Default::default()
     };
-    let slide = scormcraft_designs::compose(&base, &heading, &c.theme, c.stage_size, "minimal").unwrap_or(base);
+    Ok(scormcraft_designs::compose(&base, &heading, &c.theme, c.stage_size, "minimal").unwrap_or(base))
+}
+
+fn quiz_add(args: &Value) -> Result<String, String> {
+    let f = Target::at(s(args, "path")?)?;
+    let c = f.load()?;
+    let (scene, index) = placement(&c, args)?;
+    let q_num = c.slides().filter(|x| matches!(x.kind, scormcraft_core::schema::SlideKind::Quiz { .. })).count() + 1;
+    let slide = build_quiz_slide(&c, args, q_num)?;
     let said = format!("Added question slide \"{}\" {}.", slide.base.name, slide.id());
     commit(&f, c, Op::InsertSlide { scene, index, slide }, said)
+}
+
+fn quiz_batch_add(args: &Value) -> Result<String, String> {
+    let f = Target::at(s(args, "path")?)?;
+    let c = f.load()?;
+    let (scene, start_index) = placement(&c, args)?;
+    let items = args.get("questions").and_then(Value::as_array).filter(|a| !a.is_empty()).ok_or("questions must be a non-empty array")?;
+    let existing_q = c.slides().filter(|x| matches!(x.kind, scormcraft_core::schema::SlideKind::Quiz { .. })).count();
+    let mut ops = Vec::with_capacity(items.len());
+    let mut added_ids = Vec::with_capacity(items.len());
+    for (i, item) in items.iter().enumerate() {
+        let slide = build_quiz_slide(&c, item, existing_q + i + 1)?;
+        added_ids.push(format!("\"{}\" {}", slide.base.name, slide.id()));
+        ops.push(Op::InsertSlide { scene: scene.clone(), index: start_index + i, slide });
+    }
+    let said = format!("Added {} question slides:\n{}", added_ids.len(), added_ids.join("\n"));
+    commit(&f, c, Op::Batch { ops }, said)
+}
+
+fn strip_html_words(html: &str) -> usize {
+    let mut plain = String::with_capacity(html.len());
+    let mut in_tag = false;
+    for ch in html.chars() {
+        match ch {
+            '<' => in_tag = true,
+            '>' => {
+                in_tag = false;
+                plain.push(' ');
+            }
+            _ if !in_tag => plain.push(ch),
+            _ => {}
+        }
+    }
+    plain.split_whitespace().count()
+}
+
+fn course_stats(args: &Value) -> Result<String, String> {
+    use scormcraft_core::schema::{BlockKind, SlideKind};
+    let f = Target::at(s(args, "path")?)?;
+    let c = f.load()?;
+    let lang = c.metadata.language.as_str();
+    let mut total_slides = 0usize;
+    let mut content_slides = 0usize;
+    let mut quiz_slides = 0usize;
+    let mut other_slides = 0usize;
+    let mut total_blocks = 0usize;
+    let mut total_layers = 0usize;
+    let mut total_triggers = 0usize;
+    let mut slide_words = 0usize;
+    let mut note_words = 0usize;
+    let mut quiz_points = 0.0f64;
+    let mut quiz_kinds: BTreeMap<String, usize> = BTreeMap::new();
+    let mut text_blocks = 0usize;
+    let mut locale_hits: BTreeMap<String, usize> = BTreeMap::new();
+
+    for slide in c.slides() {
+        total_slides += 1;
+        total_layers += slide.base.layers.len();
+        total_triggers += slide.base.triggers.len();
+        if let Some(notes) = &slide.base.notes {
+            note_words += strip_html_words(notes);
+        }
+        match &slide.kind {
+            SlideKind::Content => content_slides += 1,
+            SlideKind::Quiz { question } => {
+                quiz_slides += 1;
+                quiz_points += question.base.points;
+                let k = serde_json::to_value(question).ok().and_then(|v| v.get("type").and_then(Value::as_str).map(str::to_owned)).unwrap_or_else(|| "quiz".into());
+                *quiz_kinds.entry(k).or_insert(0) += 1;
+            }
+            _ => other_slides += 1,
+        }
+        for block in slide.all_blocks() {
+            total_blocks += 1;
+            if let BlockKind::Text { content, .. } = &block.kind {
+                text_blocks += 1;
+                if let Some(t) = content.resolve(lang, lang) {
+                    slide_words += strip_html_words(t);
+                }
+                for (loc_key, val) in &content.0 {
+                    if !val.trim().is_empty() {
+                        *locale_hits.entry(loc_key.as_str().to_owned()).or_insert(0) += 1;
+                    }
+                }
+            }
+        }
+    }
+    let total_words = slide_words + note_words;
+    let est_minutes = ((total_words as f64 / 150.0) + (quiz_slides as f64 * 0.75)).max(1.0).round() as usize;
+    let mut out = format!(
+        "Course: \"{}\" ({lang})\nScenes: {}  |  Slides: {total_slides} (content: {content_slides}, quiz: {quiz_slides}, other: {other_slides})\nBlocks: {total_blocks}  |  Layers: {total_layers}  |  Triggers: {total_triggers}  |  Variables: {}\nWords: {total_words} (slides: {slide_words}, notes: {note_words})  |  Estimated duration: ~{est_minutes} min",
+        title_of(&c),
+        c.scenes.len(),
+        c.variables.len(),
+    );
+    if quiz_slides > 0 {
+        let breakdown: Vec<String> = quiz_kinds.iter().map(|(k, v)| format!("{k}: {v}")).collect();
+        out.push_str(&format!("\nQuizzes: {quiz_slides} questions, {quiz_points:.0} total points ({})", breakdown.join(", ")));
+    }
+    if text_blocks > 0 && !locale_hits.is_empty() {
+        let langs: Vec<String> = locale_hits
+            .iter()
+            .map(|(l, n)| format!("{l}: {}/{} ({:.0}%)", n, text_blocks, (*n as f64 / text_blocks as f64) * 100.0))
+            .collect();
+        out.push_str(&format!("\nText coverage: {}", langs.join(", ")));
+    }
+    Ok(out)
 }
 
 fn media_add(args: &Value) -> Result<String, String> {
@@ -1062,5 +1191,24 @@ mod tests {
         let (d, _p) = new_course("list");
         let r = ok("course_list", json!({ "dir": d }));
         assert!(r.contains("\"Fire safety\""), "{r}");
+    }
+
+    #[test]
+    fn quiz_batch_add_and_course_stats_work() {
+        let (_d, p) = new_course("stats");
+        ok("slide_add", json!({ "path": p, "title": "Fire exits", "lead": "Always know two exits.", "notes": "Speak clearly." }));
+        let batch = ok(
+            "quiz_batch_add",
+            json!({
+                "path": p,
+                "questions": [
+                    { "kind": "true-false", "prompt": "Use stairs during a fire?", "correctAnswer": true, "points": 15 },
+                    { "kind": "multiple-choice", "prompt": "What does PASS stand for?", "choices": [{ "text": "Pull, Aim, Squeeze, Sweep", "correct": true }, { "text": "Push, Ask, Stop, Run" }] }
+                ]
+            }),
+        );
+        assert!(batch.contains("Added 2 question slides"), "{batch}");
+        let stats = ok("course_stats", json!({ "path": p }));
+        assert!(stats.contains("Slides: 4") && stats.contains("Quizzes: 2 questions, 25 total points"), "{stats}");
     }
 }

@@ -390,7 +390,7 @@ fn Shell() -> Element {
                         header { class: "studio-header",
                             Link { class: "topbar-brand", to: Route::Library {},
                                 span { class: "brand-mark", "aria-hidden": "true" }
-                                span { "SCORMCraft" }
+                                span { "KTZSmartScorm" }
                             }
                             if !LOCAL {
                                 if let Some(t) = &tenant {

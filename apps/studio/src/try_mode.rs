@@ -28,7 +28,10 @@ use crate::trf;
 
 /// Where the studio is served from. Kept files live under it, so the service
 /// worker (scoped to it) can answer for them.
-pub const BASE: &str = "/try";
+pub const BASE: &str = match option_env!("SCORMCRAFT_BASE_PATH") {
+    Some(p) => p,
+    None => "/try",
+};
 
 /// The courses a visitor starts with: the sample library (examples/courses).
 const SAMPLES: &[&str] = &[
@@ -36,6 +39,9 @@ const SAMPLES: &[&str] = &[
     include_str!(concat!(env!("OUT_DIR"), "/phishing-awareness.json")),
     include_str!(concat!(env!("OUT_DIR"), "/customer-service.json")),
     include_str!(concat!(env!("OUT_DIR"), "/hiking-safety.json")),
+    include_str!(concat!(env!("OUT_DIR"), "/employee-onboarding.json")),
+    include_str!(concat!(env!("OUT_DIR"), "/data-privacy.json")),
+    include_str!(concat!(env!("OUT_DIR"), "/product-training.json")),
 ];
 
 /// Saved versions kept per course in this tab, newest last. Only the latest

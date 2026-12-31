@@ -85,6 +85,7 @@ pub const DESIGNS: &[Design] = &[
     d("big", mark("One big + small"), Family::Content),
     d("steps", mark("Steps"), Family::Content),
     d("bands", mark("Full-width bands"), Family::Content),
+    d("compare", mark("Comparison"), Family::Content),
 ];
 
 /// Why a slide can't take a design.

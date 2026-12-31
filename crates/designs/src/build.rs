@@ -614,6 +614,41 @@ fn bands(c: &Content, s: &Scale) -> Option<Value> {
     Some(boxed("column", rows, json!({ "gap": 0 })))
 }
 
+fn compare(c: &Content, s: &Scale) -> Option<Value> {
+    if c.items.is_empty() {
+        return None;
+    }
+    let cols = if c.items.len() >= 2 { 2 } else { 1 };
+    let cards: Vec<Value> = c
+        .items
+        .iter()
+        .enumerate()
+        .map(|(i, it)| {
+            let n = i + 1;
+            let bar_color = if i % 2 == 0 { ACCENT } else { INK };
+            let bar = boxed("row", vec![], json!({ "name": "Rule", "fill": bar_color, "flow": flow(json!("fill"), json!({ "fixed": 4 })) }));
+            let mut kids = vec![bar];
+            if let Some(m) = mark(it, n, Look { upper: true, ..eyebrow_look(s) }, false) {
+                kids.push(m);
+            }
+            kids.extend(words(it, n, s, false, None));
+            boxed(
+                "column",
+                kids,
+                merge(
+                    json!({ "gap": 10, "flow": flow(json!("fill"), json!("fill")) }),
+                    card_look(CARD, 16.0, s.px(26.0), true),
+                ),
+            )
+        })
+        .collect();
+    Some(boxed(
+        "grid",
+        cards,
+        json!({ "columns": vec![json!({ "fr": 1 }); cols], "gap": 24, "align": "stretch" }),
+    ))
+}
+
 /// The ids in a block tree.
 pub(crate) fn ids(v: &Value, out: &mut Vec<String>) {
     if let Some(id) = v.get("id").and_then(Value::as_str) {
@@ -644,6 +679,7 @@ pub(crate) fn build(slide: &Slide, c: &Content, design: &Design, stage: StageSiz
         "big" => content(c, &s, big_and_small(c, &s)),
         "steps" => content(c, &s, steps(c, &s)),
         "bands" => content(c, &s, bands(c, &s)),
+        "compare" => content(c, &s, compare(c, &s)),
         _ => return Err(Refusal::UnknownDesign),
     };
     // Title slides sit in the middle of the page; content starts at the top.

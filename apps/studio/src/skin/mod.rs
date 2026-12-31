@@ -95,12 +95,14 @@ pub const FONTS: [(&str, &str); 4] = [
 /// The built-in skins' ids, names and blurbs. Names and blurbs are English,
 /// translated where shown (see [`Skin::display_name`]); a skin's stored name
 /// is never translated.
-const BUILTIN_TEXT: [(&str, &str, &str); 5] = [
+const BUILTIN_TEXT: [(&str, &str, &str); 7] = [
     ("classic", mark("Classic"), mark("Light grey chrome, a white ribbon with tabs and a blue accent, as in Office apps.")),
     ("workshop", mark("Workshop"), mark("The SCORMCraft look: eucalyptus green on drafting paper, with a floating toolbar.")),
     ("night-gum", mark("Night Gum"), mark("Dark eucalyptus with a pale gum-leaf accent, easy on the eyes after dark.")),
     ("studio", mark("Studio"), mark("Clean cool greys with a calm slate-blue accent.")),
     ("high-contrast", mark("High Contrast"), mark("Black on white with strong borders and a heavy focus ring (WCAG AAA).")),
+    ("midnight-slate", mark("Midnight Slate"), mark("Deep slate dark mode with crisp sky-blue accents and a tabbed ribbon.")),
+    ("warm-ivory", mark("Warm Ivory"), mark("Soft warm stone with ivory panels, deep teal accents and a floating toolbar.")),
 ];
 
 fn make(id: &str, name: &str, blurb: &str, layout: Layout, radius: u32, font: &str, c: [&str; 12]) -> Skin {
@@ -161,6 +163,24 @@ pub fn builtins() -> Vec<Skin> {
             2,
             SYSTEM_FONT,
             ["#ffffff", "#ffffff", "#000000", "#141414", "#242424", "#000000", "#e4e4e4", "#0030c8", "#ffffff", "#005a1e", "#a30000", "#6e3600"],
+        ),
+        make(
+            BUILTIN_TEXT[5].0,
+            BUILTIN_TEXT[5].1,
+            BUILTIN_TEXT[5].2,
+            Ribbon,
+            8,
+            FONTS[1].1,
+            ["#0f172a", "#1e293b", "#f8fafc", "#cbd5e1", "#94a3b8", "#334155", "#273549", "#38bdf8", "#0f172a", "#4ade80", "#fca5a5", "#fbbf24"],
+        ),
+        make(
+            BUILTIN_TEXT[6].0,
+            BUILTIN_TEXT[6].1,
+            BUILTIN_TEXT[6].2,
+            Floating,
+            8,
+            FONTS[1].1,
+            ["#f5f2eb", "#fffdf9", "#1c1917", "#44403c", "#57534e", "#d6d3cd", "#ebe6dc", "#0f766e", "#ffffff", "#15803d", "#b91c1c", "#9a4a06"],
         ),
     ]
 }

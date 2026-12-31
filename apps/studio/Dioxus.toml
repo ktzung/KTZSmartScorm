@@ -3,7 +3,7 @@ name = "scormcraft-studio"
 default_platform = "web"
 
 [web.app]
-title = "SCORMCraft Studio"
+title = "KTZSmartScorm"
 
 # In development `dx serve` forwards API calls to a local scormcraft-server,
 # so the studio and API share an origin as they do in production.

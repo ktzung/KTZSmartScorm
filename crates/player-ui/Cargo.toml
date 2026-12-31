@@ -10,7 +10,6 @@ publish.workspace = true
 serde = { version = "1.0.229", features = ["derive"] }
 scormcraft-platform = { version = "0.3.1", path = "../platform" }
 dioxus = { version = "=0.7.10", default-features = false, features = ["macro", "html", "signals", "hooks", "document"] }
-gloo-timers = { version = "0.4.0", features = ["futures"] }
 js-sys = "0.3.106"
 scormcraft-a11y = { version = "0.3.1", path = "../a11y" }
 scormcraft-core = { version = "0.3.1", path = "../core" }

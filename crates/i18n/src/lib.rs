@@ -82,7 +82,7 @@ impl Lang {
     ];
 
     /// The languages the studio itself can be shown in.
-    pub const STUDIO: [Lang; 4] = [Lang::En, Lang::Es, Lang::PtBr, Lang::It];
+    pub const STUDIO: [Lang; 5] = [Lang::En, Lang::Es, Lang::PtBr, Lang::It, Lang::Vi];
 
     /// The BCP 47 tag, for `<html lang>`, a course's language and keeping the choice.
     pub fn tag(self) -> &'static str {
@@ -195,7 +195,7 @@ macro_rules! files {
 // Two functions, and nothing that picks between them while running: a program
 // that only speaks one domain (the player in an exported course) then leaves
 // the other's catalogs out.
-files!(studio_file, "studio": Es => "es", PtBr => "pt-BR", It => "it");
+files!(studio_file, "studio": Es => "es", PtBr => "pt-BR", It => "it", Vi => "vi");
 files!(player_file, "player":
     Es => "es", PtBr => "pt-BR", Fr => "fr", De => "de", It => "it", Nl => "nl", Id => "id",
     Pl => "pl", Tr => "tr", Ja => "ja", Ko => "ko", ZhHans => "zh-Hans", Vi => "vi", Th => "th");

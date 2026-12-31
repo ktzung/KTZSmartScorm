@@ -21,13 +21,13 @@ fn default_is_classic_with_the_ribbon() {
 }
 
 #[test]
-fn five_builtins_with_the_promised_layouts() {
+fn seven_builtins_with_the_promised_layouts() {
     let b = builtins();
     let ids: Vec<_> = b.iter().map(|s| s.id.as_str()).collect();
-    assert_eq!(ids, ["classic", "workshop", "night-gum", "studio", "high-contrast"]);
+    assert_eq!(ids, ["classic", "workshop", "night-gum", "studio", "high-contrast", "midnight-slate", "warm-ivory"]);
     assert_eq!(b[0].layout, Layout::Ribbon);
     assert_eq!(b[1].layout, Layout::Floating);
-    assert!(b[2].dark && !b[0].dark && !b[1].dark && !b[3].dark && !b[4].dark);
+    assert!(b[2].dark && b[5].dark && !b[0].dark && !b[1].dark && !b[3].dark && !b[4].dark && !b[6].dark);
     assert_eq!(b[0].radius, 3);
     assert_eq!(b[1].radius, 10);
 }
@@ -295,7 +295,7 @@ fn print_classic_css() {
 #[test]
 fn only_the_ribbon_skins_get_the_office_layout() {
     let ribbon: Vec<String> = builtins().iter().filter(|s| s.layout == Layout::Ribbon).map(|s| s.id.clone()).collect();
-    assert_eq!(ribbon, ["classic", "high-contrast"]);
+    assert_eq!(ribbon, ["classic", "high-contrast", "midnight-slate"]);
     for s in builtins().iter().filter(|s| s.layout == Layout::Floating) {
         assert_eq!(s.layout.as_str(), "floating", "{}", s.id);
     }

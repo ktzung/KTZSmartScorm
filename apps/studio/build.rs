@@ -17,7 +17,15 @@ mod contributors_parse;
 mod pack_json;
 
 /// The sample courses built into the studio, from examples/courses.
-const SAMPLES: &[&str] = &["workplace-safety", "phishing-awareness", "customer-service", "hiking-safety"];
+const SAMPLES: &[&str] = &[
+    "workplace-safety",
+    "phishing-awareness",
+    "customer-service",
+    "hiking-safety",
+    "employee-onboarding",
+    "data-privacy",
+    "product-training",
+];
 
 /// Run git in the repository root; `None` when git is missing or the command fails.
 fn git(root: &Path, args: &[&str]) -> Option<String> {

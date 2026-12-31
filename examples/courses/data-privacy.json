@@ -1,0 +1,4041 @@
+{
+  "schemaVersion": "1.9.0",
+  "id": "6f7c4c16-f23b-4a97-ac46-b4eab9ace05f",
+  "metadata": {
+    "title": {
+      "en": "Data Privacy & Information Security"
+    },
+    "version": "1.0.0",
+    "language": "en",
+    "supportedLocales": [
+      "en"
+    ],
+    "tags": [],
+    "createdAt": "2026-12-31T16:56:54.125641Z",
+    "updatedAt": "2026-12-31T16:56:54.125642Z"
+  },
+  "theme": {
+    "id": "crimson-executive",
+    "name": "Crimson Executive",
+    "colors": {
+      "primary": "#BE123C",
+      "secondary": "#27272A",
+      "accent": "#FB7185",
+      "background": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "text": "#18181B",
+      "textLight": "#52525B",
+      "success": "#0F7A55",
+      "error": "#B42318",
+      "warning": "#8A6100",
+      "palette": {
+        "body": "#3F3F46",
+        "deep": "#9F1239",
+        "ground": "#FAF9F6",
+        "ink": "#18181B",
+        "label": "#71717A",
+        "line": "#E4E4E7",
+        "main": "#FB7185",
+        "primary": "#BE123C",
+        "ring": "#D4D4D8",
+        "surface": "#FFFFFF",
+        "tint": "#FFE4E6",
+        "track": "#F4F4F5",
+        "white": "#FFFFFF"
+      }
+    },
+    "fonts": {
+      "heading": "Plus Jakarta Sans",
+      "body": "Plus Jakarta Sans"
+    },
+    "playerChrome": {
+      "background": "var(--pd-ground)",
+      "foreground": "var(--pd-ink)",
+      "progressBar": "var(--pd-deep)"
+    },
+    "textStyles": [
+      {
+        "id": "eafe42c6-ff29-5b7c-87e7-405a6d5fb5f0",
+        "name": "Display",
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": 72.0,
+        "fontWeight": "800",
+        "lineHeight": 1.02,
+        "letterSpacing": -2.52,
+        "color": "var(--pd-ink)"
+      },
+      {
+        "id": "297f99b3-040e-51fc-87eb-ac517b801c97",
+        "name": "Heading",
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": 54.0,
+        "fontWeight": "800",
+        "lineHeight": 1.05,
+        "letterSpacing": -1.62,
+        "color": "var(--pd-ink)"
+      },
+      {
+        "id": "e35b6c7b-0971-57a8-ab86-e0c867d9ab26",
+        "name": "Card title",
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": 22.0,
+        "fontWeight": "800",
+        "lineHeight": 1.2,
+        "letterSpacing": -0.22,
+        "color": "var(--pd-ink)"
+      },
+      {
+        "id": "9111e463-ef67-5f1c-afbb-7770b1803cfd",
+        "name": "Body",
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": 20.0,
+        "fontWeight": "400",
+        "lineHeight": 1.6,
+        "letterSpacing": 0.0,
+        "color": "var(--pd-body)"
+      },
+      {
+        "id": "771afaed-1703-5cf0-b176-069acf3f83c1",
+        "name": "Label",
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": 14.0,
+        "fontWeight": "700",
+        "lineHeight": 1.4,
+        "letterSpacing": 0.0,
+        "color": "var(--pd-label)"
+      }
+    ],
+    "buttonStyles": [
+      {
+        "id": "f977f424-8ee6-57fd-b265-42cf2b1e23b4",
+        "name": "Primary",
+        "fill": "var(--pd-deep)",
+        "color": "var(--pd-white)",
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": 17.0,
+        "fontWeight": "700",
+        "cornerRadius": 500.0
+      },
+      {
+        "id": "46bf6c21-4fc2-57c1-b82d-8b1e1f602bd4",
+        "name": "Secondary",
+        "fill": "var(--pd-surface)",
+        "color": "var(--pd-ink)",
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": 17.0,
+        "fontWeight": "700",
+        "cornerRadius": 500.0
+      }
+    ],
+    "questionChrome": {
+      "optionRadius": 20.0,
+      "optionBorderColor": "var(--pd-line)",
+      "optionSelectedFill": {
+        "kind": "solid",
+        "color": "var(--pd-tint)"
+      },
+      "submitLabel": "Check answer"
+    },
+    "pack": {
+      "id": "crimson-executive",
+      "version": "1.2.0",
+      "colorway": "crimson"
+    },
+    "player": {
+      "preset": "panels",
+      "look": {
+        "background": "var(--pd-ground)",
+        "surface": "var(--pd-surface)",
+        "text": "var(--pd-ink)",
+        "muted": "var(--pd-label)",
+        "line": "var(--pd-line)",
+        "primary": "var(--pd-deep)",
+        "onPrimary": "var(--pd-white)",
+        "soft": "var(--pd-tint)",
+        "radius": 20.0,
+        "font": "Plus Jakarta Sans",
+        "headingFont": "Plus Jakarta Sans",
+        "density": "comfortable",
+        "scheme": "light"
+      }
+    }
+  },
+  "stageSize": {
+    "width": 1280,
+    "height": 720
+  },
+  "navigation": {
+    "mode": "linear",
+    "showMenu": true,
+    "showProgress": true,
+    "allowBack": true,
+    "allowSkip": false
+  },
+  "scoring": {
+    "mode": "graded",
+    "passingScore": 80.0,
+    "maxAttempts": 1,
+    "showResults": true,
+    "trackInteractions": true
+  },
+  "questionPools": [],
+  "scenes": [
+    {
+      "id": "22c18622-bd8d-4c58-864b-9fab3567d142",
+      "name": "Scene 1",
+      "slides": [
+        {
+          "id": "4788aadf-8c59-413b-98ce-e9feed02a94c",
+          "name": "Slide 1",
+          "blocks": [],
+          "layers": [],
+          "advanceBehavior": "user",
+          "advanceDelayMs": 0,
+          "revisitBehavior": "auto",
+          "triggers": [],
+          "showInMenu": true,
+          "layoutMode": "free",
+          "type": "content"
+        },
+        {
+          "id": "6a130b26-639b-4fef-bc69-c3bf46235123",
+          "name": "Protecting Customer Trust",
+          "blocks": [
+            {
+              "id": "theme-99f8bd1c-55d9-4c93-9bf2-fc63f1c666b6",
+              "name": "Layout: concept",
+              "position": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "size": {
+                "width": 1280.0,
+                "height": 720.0
+              },
+              "rotation": 0.0,
+              "flipH": false,
+              "flipV": false,
+              "opacity": 1.0,
+              "locked": false,
+              "visible": true,
+              "layerOrder": 0,
+              "states": [],
+              "initialState": "normal",
+              "motionPaths": [],
+              "shadows": [],
+              "flow": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "type": "container",
+              "layout": "row",
+              "cols": 12,
+              "gutter": 16.0,
+              "padding": 0.0,
+              "children": [
+                {
+                  "id": "theme-f6ea91ef-edda-467e-b075-7b8614ff23dc",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 200.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "shadows": [],
+                  "flow": {
+                    "width": {
+                      "fixed": 440.0
+                    },
+                    "height": "hug"
+                  },
+                  "type": "container",
+                  "layout": "column",
+                  "cols": 12,
+                  "gutter": 16.0,
+                  "padding": 0.0,
+                  "children": [
+                    {
+                      "id": "theme-afab935d-a72b-415d-983a-a565bcbb007f",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 500.0
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-tint)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "hug",
+                        "height": "hug"
+                      },
+                      "type": "container",
+                      "layout": "row",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "text-23433768-9fa4-4c93-ad37-bfa05c7308e8",
+                          "name": "Eyebrow",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "hug",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Compliance</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 14.0,
+                            "fontWeight": "700",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-deep)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.3,
+                            "letterSpacing": 0.3,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 0.0,
+                      "paddingSides": {
+                        "top": 8.0,
+                        "right": 18.0,
+                        "bottom": 8.0,
+                        "left": 18.0
+                      }
+                    },
+                    {
+                      "id": "text-55415fcb-f227-47c6-bc05-c041eda10598",
+                      "name": "Title",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 50.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "type": "text",
+                      "content": {
+                        "en": "<p>Protecting Customer Trust</p>"
+                      },
+                      "style": {
+                        "fontFamily": "var(--pd-font-heading)",
+                        "fontSize": 46.0,
+                        "fontWeight": "800",
+                        "fontStyle": "normal",
+                        "color": "var(--pd-ink)",
+                        "textAlign": "left",
+                        "verticalAlign": "top",
+                        "lineHeight": 1.08,
+                        "letterSpacing": -1.2,
+                        "textDecoration": "none",
+                        "textTransform": "none"
+                      }
+                    },
+                    {
+                      "id": "text-88a98cd0-34bd-4aea-bf9d-8d340690ccfa",
+                      "name": "Lead",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 32.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "type": "text",
+                      "content": {
+                        "en": "<p>Practical rules for handling personal data, credentials, and security incidents.</p>"
+                      },
+                      "style": {
+                        "fontFamily": "var(--pd-font-body)",
+                        "fontSize": 20.0,
+                        "fontWeight": "400",
+                        "fontStyle": "normal",
+                        "color": "var(--pd-body)",
+                        "textAlign": "left",
+                        "verticalAlign": "top",
+                        "lineHeight": 1.6,
+                        "letterSpacing": 0.0,
+                        "textDecoration": "none",
+                        "textTransform": "none"
+                      }
+                    }
+                  ],
+                  "gap": 16.0
+                }
+              ],
+              "gap": 48.0,
+              "paddingSides": {
+                "top": 64.0,
+                "right": 64.0,
+                "bottom": 64.0,
+                "left": 64.0
+              },
+              "align": "center"
+            }
+          ],
+          "background": {
+            "color": "var(--pd-ground)",
+            "fit": "cover"
+          },
+          "layers": [],
+          "advanceBehavior": "user",
+          "advanceDelayMs": 0,
+          "revisitBehavior": "auto",
+          "triggers": [],
+          "showInMenu": true,
+          "layoutMode": "free",
+          "type": "content"
+        },
+        {
+          "id": "40fecd90-5522-40d2-a808-32c59ce595b6",
+          "name": "Data Handling Pillars",
+          "blocks": [
+            {
+              "id": "theme-38d2b337-018d-4ab7-b249-7d289ba34adb",
+              "name": "Layout: steps",
+              "position": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "size": {
+                "width": 1280.0,
+                "height": 720.0
+              },
+              "rotation": 0.0,
+              "flipH": false,
+              "flipV": false,
+              "opacity": 1.0,
+              "locked": false,
+              "visible": true,
+              "layerOrder": 0,
+              "states": [],
+              "initialState": "normal",
+              "motionPaths": [],
+              "shadows": [],
+              "flow": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "type": "container",
+              "layout": "column",
+              "cols": 12,
+              "gutter": 16.0,
+              "padding": 0.0,
+              "children": [
+                {
+                  "id": "theme-5f9a750f-2b3f-42a9-9ea5-3c6699d99734",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 200.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "border": {
+                    "width": 0.0,
+                    "color": "#000000",
+                    "style": "solid",
+                    "radius": 500.0
+                  },
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "background": {
+                    "kind": "solid",
+                    "color": "var(--pd-tint)"
+                  },
+                  "shadows": [],
+                  "flow": {
+                    "width": "hug",
+                    "height": "hug"
+                  },
+                  "type": "container",
+                  "layout": "row",
+                  "cols": 12,
+                  "gutter": 16.0,
+                  "padding": 0.0,
+                  "children": [
+                    {
+                      "id": "text-f2e88d95-db34-45bd-99ca-604550370d77",
+                      "name": "Eyebrow",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 24.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "shadows": [],
+                      "flow": {
+                        "width": "hug",
+                        "height": "hug"
+                      },
+                      "type": "text",
+                      "content": {
+                        "en": "<p>Core Principles</p>"
+                      },
+                      "style": {
+                        "fontFamily": "var(--pd-font-body)",
+                        "fontSize": 14.0,
+                        "fontWeight": "700",
+                        "fontStyle": "normal",
+                        "color": "var(--pd-deep)",
+                        "textAlign": "left",
+                        "verticalAlign": "top",
+                        "lineHeight": 1.3,
+                        "letterSpacing": 0.3,
+                        "textDecoration": "none",
+                        "textTransform": "none"
+                      }
+                    }
+                  ],
+                  "gap": 0.0,
+                  "paddingSides": {
+                    "top": 8.0,
+                    "right": 18.0,
+                    "bottom": 8.0,
+                    "left": 18.0
+                  }
+                },
+                {
+                  "id": "text-ba49e4a8-d122-4141-af84-b5e0b355935f",
+                  "name": "Title",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 48.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "shadows": [],
+                  "flow": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "type": "text",
+                  "content": {
+                    "en": "<p>Data Handling Pillars</p>"
+                  },
+                  "style": {
+                    "fontFamily": "var(--pd-font-heading)",
+                    "fontSize": 44.0,
+                    "fontWeight": "800",
+                    "fontStyle": "normal",
+                    "color": "var(--pd-ink)",
+                    "textAlign": "center",
+                    "verticalAlign": "top",
+                    "lineHeight": 1.1,
+                    "letterSpacing": -1.2,
+                    "textDecoration": "none",
+                    "textTransform": "none"
+                  }
+                },
+                {
+                  "id": "theme-920ce19a-fdf4-4180-9f89-d535de50b8a5",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 200.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "shadows": [],
+                  "flow": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "type": "container",
+                  "layout": "row",
+                  "cols": 12,
+                  "gutter": 16.0,
+                  "padding": 0.0,
+                  "children": [
+                    {
+                      "id": "theme-cb61f0a0-58bf-4dc9-a7a1-4c9860a45e72",
+                      "name": "Item 1",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 24.0
+                      },
+                      "shadow": {
+                        "offsetX": 0.0,
+                        "offsetY": 10.0,
+                        "blur": 30.0,
+                        "spread": 0.0,
+                        "color": "rgba(28,27,41,0.08)",
+                        "inset": false
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-surface)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "fill"
+                      },
+                      "type": "container",
+                      "layout": "column",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "theme-c375df5d-c7a0-473b-a18a-1d57c68fc3d6",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 200.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "border": {
+                            "width": 0.0,
+                            "color": "#000000",
+                            "style": "solid",
+                            "radius": 24.0
+                          },
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "background": {
+                            "kind": "solid",
+                            "color": "var(--pd-tint)"
+                          },
+                          "shadows": [],
+                          "flow": {
+                            "width": {
+                              "fixed": 48.0
+                            },
+                            "height": {
+                              "fixed": 48.0
+                            }
+                          },
+                          "type": "container",
+                          "layout": "row",
+                          "cols": 12,
+                          "gutter": 16.0,
+                          "padding": 0.0,
+                          "children": [
+                            {
+                              "id": "theme-7345db57-7682-4d83-afb3-436ab1510b9b",
+                              "name": "Item 1 number",
+                              "position": {
+                                "x": 0.0,
+                                "y": 0.0
+                              },
+                              "size": {
+                                "width": 400.0,
+                                "height": 24.0
+                              },
+                              "rotation": 0.0,
+                              "flipH": false,
+                              "flipV": false,
+                              "opacity": 1.0,
+                              "locked": false,
+                              "visible": true,
+                              "layerOrder": 0,
+                              "states": [],
+                              "initialState": "normal",
+                              "motionPaths": [],
+                              "shadows": [],
+                              "flow": {
+                                "width": "fill",
+                                "height": "hug"
+                              },
+                              "type": "text",
+                              "content": {
+                                "en": "<p>1</p>"
+                              },
+                              "style": {
+                                "fontFamily": "var(--pd-font-body)",
+                                "fontSize": 20.0,
+                                "fontWeight": "800",
+                                "fontStyle": "normal",
+                                "color": "var(--pd-deep)",
+                                "textAlign": "center",
+                                "verticalAlign": "top",
+                                "lineHeight": 1.0,
+                                "letterSpacing": 0.0,
+                                "textDecoration": "none",
+                                "textTransform": "none"
+                              }
+                            }
+                          ],
+                          "gap": 0.0,
+                          "align": "center",
+                          "justify": "center"
+                        },
+                        {
+                          "id": "text-ddc99b53-3729-463c-bec8-e039d3634a25",
+                          "name": "Item 1 title",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 25.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Data Minimization</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-heading)",
+                            "fontSize": 20.0,
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-ink)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.25,
+                            "letterSpacing": -0.2,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        },
+                        {
+                          "id": "text-484796d5-81c0-49c3-9f13-63b01f52736c",
+                          "name": "Item 1 body",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Collect and retain only what is strictly required for the task.</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 15.0,
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-body)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.55,
+                            "letterSpacing": 0.0,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 12.0,
+                      "paddingSides": {
+                        "top": 24.0,
+                        "right": 24.0,
+                        "bottom": 24.0,
+                        "left": 24.0
+                      }
+                    },
+                    {
+                      "id": "theme-6578be99-a1a8-4b30-8656-a29ed4997ac7",
+                      "name": "Item 2",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 24.0
+                      },
+                      "shadow": {
+                        "offsetX": 0.0,
+                        "offsetY": 10.0,
+                        "blur": 30.0,
+                        "spread": 0.0,
+                        "color": "rgba(28,27,41,0.08)",
+                        "inset": false
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-surface)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "fill"
+                      },
+                      "type": "container",
+                      "layout": "column",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "theme-001a27c9-86e7-43de-afc7-4545a851d33c",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 200.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "border": {
+                            "width": 0.0,
+                            "color": "#000000",
+                            "style": "solid",
+                            "radius": 24.0
+                          },
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "background": {
+                            "kind": "solid",
+                            "color": "var(--pd-tint)"
+                          },
+                          "shadows": [],
+                          "flow": {
+                            "width": {
+                              "fixed": 48.0
+                            },
+                            "height": {
+                              "fixed": 48.0
+                            }
+                          },
+                          "type": "container",
+                          "layout": "row",
+                          "cols": 12,
+                          "gutter": 16.0,
+                          "padding": 0.0,
+                          "children": [
+                            {
+                              "id": "theme-56e8bcdb-e0cf-40db-8969-06bdd56e9931",
+                              "name": "Item 2 number",
+                              "position": {
+                                "x": 0.0,
+                                "y": 0.0
+                              },
+                              "size": {
+                                "width": 400.0,
+                                "height": 24.0
+                              },
+                              "rotation": 0.0,
+                              "flipH": false,
+                              "flipV": false,
+                              "opacity": 1.0,
+                              "locked": false,
+                              "visible": true,
+                              "layerOrder": 0,
+                              "states": [],
+                              "initialState": "normal",
+                              "motionPaths": [],
+                              "shadows": [],
+                              "flow": {
+                                "width": "fill",
+                                "height": "hug"
+                              },
+                              "type": "text",
+                              "content": {
+                                "en": "<p>2</p>"
+                              },
+                              "style": {
+                                "fontFamily": "var(--pd-font-body)",
+                                "fontSize": 20.0,
+                                "fontWeight": "800",
+                                "fontStyle": "normal",
+                                "color": "var(--pd-deep)",
+                                "textAlign": "center",
+                                "verticalAlign": "top",
+                                "lineHeight": 1.0,
+                                "letterSpacing": 0.0,
+                                "textDecoration": "none",
+                                "textTransform": "none"
+                              }
+                            }
+                          ],
+                          "gap": 0.0,
+                          "align": "center",
+                          "justify": "center"
+                        },
+                        {
+                          "id": "text-1cf440bd-7153-4178-b01e-1616d077fb8e",
+                          "name": "Item 2 title",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 25.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Least Privilege</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-heading)",
+                            "fontSize": 20.0,
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-ink)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.25,
+                            "letterSpacing": -0.2,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        },
+                        {
+                          "id": "text-5054cea1-5bae-4880-85a8-e2a94993eea4",
+                          "name": "Item 2 body",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Request access only to systems needed for your role.</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 15.0,
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-body)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.55,
+                            "letterSpacing": 0.0,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 12.0,
+                      "paddingSides": {
+                        "top": 24.0,
+                        "right": 24.0,
+                        "bottom": 24.0,
+                        "left": 24.0
+                      }
+                    },
+                    {
+                      "id": "theme-949469af-c30d-4cdc-ab2b-d7943d84d0fa",
+                      "name": "Item 3",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 24.0
+                      },
+                      "shadow": {
+                        "offsetX": 0.0,
+                        "offsetY": 10.0,
+                        "blur": 30.0,
+                        "spread": 0.0,
+                        "color": "rgba(28,27,41,0.08)",
+                        "inset": false
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-surface)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "fill"
+                      },
+                      "type": "container",
+                      "layout": "column",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "theme-6767365d-14c8-4c7b-ba47-21517180dae6",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 200.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "border": {
+                            "width": 0.0,
+                            "color": "#000000",
+                            "style": "solid",
+                            "radius": 24.0
+                          },
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "background": {
+                            "kind": "solid",
+                            "color": "var(--pd-tint)"
+                          },
+                          "shadows": [],
+                          "flow": {
+                            "width": {
+                              "fixed": 48.0
+                            },
+                            "height": {
+                              "fixed": 48.0
+                            }
+                          },
+                          "type": "container",
+                          "layout": "row",
+                          "cols": 12,
+                          "gutter": 16.0,
+                          "padding": 0.0,
+                          "children": [
+                            {
+                              "id": "theme-9c8b9843-1a97-4906-a21a-5ec522bf5680",
+                              "name": "Item 3 number",
+                              "position": {
+                                "x": 0.0,
+                                "y": 0.0
+                              },
+                              "size": {
+                                "width": 400.0,
+                                "height": 24.0
+                              },
+                              "rotation": 0.0,
+                              "flipH": false,
+                              "flipV": false,
+                              "opacity": 1.0,
+                              "locked": false,
+                              "visible": true,
+                              "layerOrder": 0,
+                              "states": [],
+                              "initialState": "normal",
+                              "motionPaths": [],
+                              "shadows": [],
+                              "flow": {
+                                "width": "fill",
+                                "height": "hug"
+                              },
+                              "type": "text",
+                              "content": {
+                                "en": "<p>3</p>"
+                              },
+                              "style": {
+                                "fontFamily": "var(--pd-font-body)",
+                                "fontSize": 20.0,
+                                "fontWeight": "800",
+                                "fontStyle": "normal",
+                                "color": "var(--pd-deep)",
+                                "textAlign": "center",
+                                "verticalAlign": "top",
+                                "lineHeight": 1.0,
+                                "letterSpacing": 0.0,
+                                "textDecoration": "none",
+                                "textTransform": "none"
+                              }
+                            }
+                          ],
+                          "gap": 0.0,
+                          "align": "center",
+                          "justify": "center"
+                        },
+                        {
+                          "id": "text-6288882b-15aa-41ad-8d2d-028a165e404d",
+                          "name": "Item 3 title",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 25.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Encryption</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-heading)",
+                            "fontSize": 20.0,
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-ink)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.25,
+                            "letterSpacing": -0.2,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        },
+                        {
+                          "id": "text-c4cbea14-6341-4702-8c5e-c3b1f8866a6d",
+                          "name": "Item 3 body",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Always encrypt sensitive exports in transit and at rest.</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 15.0,
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-body)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.55,
+                            "letterSpacing": 0.0,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 12.0,
+                      "paddingSides": {
+                        "top": 24.0,
+                        "right": 24.0,
+                        "bottom": 24.0,
+                        "left": 24.0
+                      }
+                    },
+                    {
+                      "id": "theme-6399c853-a0ac-42ad-801d-521a2a28333f",
+                      "name": "Item 4",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 24.0
+                      },
+                      "shadow": {
+                        "offsetX": 0.0,
+                        "offsetY": 10.0,
+                        "blur": 30.0,
+                        "spread": 0.0,
+                        "color": "rgba(28,27,41,0.08)",
+                        "inset": false
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-surface)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "fill"
+                      },
+                      "type": "container",
+                      "layout": "column",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "theme-eeef7b5f-11ea-43f6-86f1-ffecc4bd8a6f",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 200.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "border": {
+                            "width": 0.0,
+                            "color": "#000000",
+                            "style": "solid",
+                            "radius": 24.0
+                          },
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "background": {
+                            "kind": "solid",
+                            "color": "var(--pd-tint)"
+                          },
+                          "shadows": [],
+                          "flow": {
+                            "width": {
+                              "fixed": 48.0
+                            },
+                            "height": {
+                              "fixed": 48.0
+                            }
+                          },
+                          "type": "container",
+                          "layout": "row",
+                          "cols": 12,
+                          "gutter": 16.0,
+                          "padding": 0.0,
+                          "children": [
+                            {
+                              "id": "theme-fc3a613e-fa23-43d3-87b2-f53da3ed3c7a",
+                              "name": "Item 4 number",
+                              "position": {
+                                "x": 0.0,
+                                "y": 0.0
+                              },
+                              "size": {
+                                "width": 400.0,
+                                "height": 24.0
+                              },
+                              "rotation": 0.0,
+                              "flipH": false,
+                              "flipV": false,
+                              "opacity": 1.0,
+                              "locked": false,
+                              "visible": true,
+                              "layerOrder": 0,
+                              "states": [],
+                              "initialState": "normal",
+                              "motionPaths": [],
+                              "shadows": [],
+                              "flow": {
+                                "width": "fill",
+                                "height": "hug"
+                              },
+                              "type": "text",
+                              "content": {
+                                "en": "<p>4</p>"
+                              },
+                              "style": {
+                                "fontFamily": "var(--pd-font-body)",
+                                "fontSize": 20.0,
+                                "fontWeight": "800",
+                                "fontStyle": "normal",
+                                "color": "var(--pd-deep)",
+                                "textAlign": "center",
+                                "verticalAlign": "top",
+                                "lineHeight": 1.0,
+                                "letterSpacing": 0.0,
+                                "textDecoration": "none",
+                                "textTransform": "none"
+                              }
+                            }
+                          ],
+                          "gap": 0.0,
+                          "align": "center",
+                          "justify": "center"
+                        },
+                        {
+                          "id": "text-75b1e1eb-aadf-4ae3-be68-57afcb6a77b9",
+                          "name": "Item 4 title",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 25.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Auditability</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-heading)",
+                            "fontSize": 20.0,
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-ink)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.25,
+                            "letterSpacing": -0.2,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        },
+                        {
+                          "id": "text-8b6ec52a-e166-479a-a502-0a782a2009a5",
+                          "name": "Item 4 body",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Log access to production customer records.</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 15.0,
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-body)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.55,
+                            "letterSpacing": 0.0,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 12.0,
+                      "paddingSides": {
+                        "top": 24.0,
+                        "right": 24.0,
+                        "bottom": 24.0,
+                        "left": 24.0
+                      }
+                    }
+                  ],
+                  "gap": 18.0,
+                  "paddingSides": {
+                    "top": 12.0,
+                    "right": 0.0,
+                    "bottom": 0.0,
+                    "left": 0.0
+                  },
+                  "align": "stretch"
+                }
+              ],
+              "gap": 14.0,
+              "paddingSides": {
+                "top": 52.0,
+                "right": 64.0,
+                "bottom": 52.0,
+                "left": 64.0
+              },
+              "align": "center"
+            }
+          ],
+          "background": {
+            "color": "var(--pd-ground)",
+            "fit": "cover"
+          },
+          "layers": [],
+          "advanceBehavior": "user",
+          "advanceDelayMs": 0,
+          "revisitBehavior": "auto",
+          "triggers": [],
+          "showInMenu": true,
+          "layoutMode": "free",
+          "type": "content"
+        },
+        {
+          "id": "607ffb8d-598e-4888-8b7c-9ec1abe7832e",
+          "name": "Safe vs. Risky Practices",
+          "blocks": [
+            {
+              "id": "theme-797008ce-56d9-4974-ab94-88e5f71abab7",
+              "name": "Layout: steps",
+              "position": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "size": {
+                "width": 1280.0,
+                "height": 720.0
+              },
+              "rotation": 0.0,
+              "flipH": false,
+              "flipV": false,
+              "opacity": 1.0,
+              "locked": false,
+              "visible": true,
+              "layerOrder": 0,
+              "states": [],
+              "initialState": "normal",
+              "motionPaths": [],
+              "shadows": [],
+              "flow": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "type": "container",
+              "layout": "column",
+              "cols": 12,
+              "gutter": 16.0,
+              "padding": 0.0,
+              "children": [
+                {
+                  "id": "theme-d4c97630-f34e-463d-a0c3-63493089429b",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 200.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "border": {
+                    "width": 0.0,
+                    "color": "#000000",
+                    "style": "solid",
+                    "radius": 500.0
+                  },
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "background": {
+                    "kind": "solid",
+                    "color": "var(--pd-tint)"
+                  },
+                  "shadows": [],
+                  "flow": {
+                    "width": "hug",
+                    "height": "hug"
+                  },
+                  "type": "container",
+                  "layout": "row",
+                  "cols": 12,
+                  "gutter": 16.0,
+                  "padding": 0.0,
+                  "children": [
+                    {
+                      "id": "text-1f881b49-a792-4fb1-90ce-536eaf81cb1f",
+                      "name": "Eyebrow",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 24.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "shadows": [],
+                      "flow": {
+                        "width": "hug",
+                        "height": "hug"
+                      },
+                      "type": "text",
+                      "content": {
+                        "en": "<p>Daily Habits</p>"
+                      },
+                      "style": {
+                        "fontFamily": "var(--pd-font-body)",
+                        "fontSize": 14.0,
+                        "fontWeight": "700",
+                        "fontStyle": "normal",
+                        "color": "var(--pd-deep)",
+                        "textAlign": "left",
+                        "verticalAlign": "top",
+                        "lineHeight": 1.3,
+                        "letterSpacing": 0.3,
+                        "textDecoration": "none",
+                        "textTransform": "none"
+                      }
+                    }
+                  ],
+                  "gap": 0.0,
+                  "paddingSides": {
+                    "top": 8.0,
+                    "right": 18.0,
+                    "bottom": 8.0,
+                    "left": 18.0
+                  }
+                },
+                {
+                  "id": "text-f270855d-1914-40a1-922d-d479e1cc3a19",
+                  "name": "Title",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 48.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "shadows": [],
+                  "flow": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "type": "text",
+                  "content": {
+                    "en": "<p>Safe vs. Risky Practices</p>"
+                  },
+                  "style": {
+                    "fontFamily": "var(--pd-font-heading)",
+                    "fontSize": 44.0,
+                    "fontWeight": "800",
+                    "fontStyle": "normal",
+                    "color": "var(--pd-ink)",
+                    "textAlign": "center",
+                    "verticalAlign": "top",
+                    "lineHeight": 1.1,
+                    "letterSpacing": -1.2,
+                    "textDecoration": "none",
+                    "textTransform": "none"
+                  }
+                },
+                {
+                  "id": "theme-562f5be2-ab38-4713-ac63-c5bac0302f49",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 200.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "shadows": [],
+                  "flow": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "type": "container",
+                  "layout": "row",
+                  "cols": 12,
+                  "gutter": 16.0,
+                  "padding": 0.0,
+                  "children": [
+                    {
+                      "id": "theme-73d96596-c681-4e0e-b9f4-1cf5173df7d7",
+                      "name": "Item 1",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 24.0
+                      },
+                      "shadow": {
+                        "offsetX": 0.0,
+                        "offsetY": 10.0,
+                        "blur": 30.0,
+                        "spread": 0.0,
+                        "color": "rgba(28,27,41,0.08)",
+                        "inset": false
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-surface)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "fill"
+                      },
+                      "type": "container",
+                      "layout": "column",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "theme-6644bae9-fbd2-4fcb-879a-eb754a828318",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 200.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "border": {
+                            "width": 0.0,
+                            "color": "#000000",
+                            "style": "solid",
+                            "radius": 24.0
+                          },
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "background": {
+                            "kind": "solid",
+                            "color": "var(--pd-tint)"
+                          },
+                          "shadows": [],
+                          "flow": {
+                            "width": {
+                              "fixed": 48.0
+                            },
+                            "height": {
+                              "fixed": 48.0
+                            }
+                          },
+                          "type": "container",
+                          "layout": "row",
+                          "cols": 12,
+                          "gutter": 16.0,
+                          "padding": 0.0,
+                          "children": [
+                            {
+                              "id": "theme-25f0aebb-8c51-4572-9c0f-873f19d34fbf",
+                              "name": "Item 1 number",
+                              "position": {
+                                "x": 0.0,
+                                "y": 0.0
+                              },
+                              "size": {
+                                "width": 400.0,
+                                "height": 24.0
+                              },
+                              "rotation": 0.0,
+                              "flipH": false,
+                              "flipV": false,
+                              "opacity": 1.0,
+                              "locked": false,
+                              "visible": true,
+                              "layerOrder": 0,
+                              "states": [],
+                              "initialState": "normal",
+                              "motionPaths": [],
+                              "shadows": [],
+                              "flow": {
+                                "width": "fill",
+                                "height": "hug"
+                              },
+                              "type": "text",
+                              "content": {
+                                "en": "<p>1</p>"
+                              },
+                              "style": {
+                                "fontFamily": "var(--pd-font-body)",
+                                "fontSize": 20.0,
+                                "fontWeight": "800",
+                                "fontStyle": "normal",
+                                "color": "var(--pd-deep)",
+                                "textAlign": "center",
+                                "verticalAlign": "top",
+                                "lineHeight": 1.0,
+                                "letterSpacing": 0.0,
+                                "textDecoration": "none",
+                                "textTransform": "none"
+                              }
+                            }
+                          ],
+                          "gap": 0.0,
+                          "align": "center",
+                          "justify": "center"
+                        },
+                        {
+                          "id": "text-b4b572ac-2738-4e22-b577-05cbd569d705",
+                          "name": "Item 1 title",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 25.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Do: Verify &amp; Encrypt</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-heading)",
+                            "fontSize": 20.0,
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-ink)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.25,
+                            "letterSpacing": -0.2,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        },
+                        {
+                          "id": "text-298b0e9f-92e1-40c2-9aff-85cb697bb2d0",
+                          "name": "Item 1 body",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Use approved SSO, verify external recipients, and store files in company drives.</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 15.0,
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-body)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.55,
+                            "letterSpacing": 0.0,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 12.0,
+                      "paddingSides": {
+                        "top": 24.0,
+                        "right": 24.0,
+                        "bottom": 24.0,
+                        "left": 24.0
+                      }
+                    },
+                    {
+                      "id": "theme-3cdc95fd-e461-4576-8300-fb4ce93b4915",
+                      "name": "Item 2",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 24.0
+                      },
+                      "shadow": {
+                        "offsetX": 0.0,
+                        "offsetY": 10.0,
+                        "blur": 30.0,
+                        "spread": 0.0,
+                        "color": "rgba(28,27,41,0.08)",
+                        "inset": false
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-surface)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "fill"
+                      },
+                      "type": "container",
+                      "layout": "column",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "theme-8b13de7d-e938-417c-9b10-9dcfb4a5b385",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 200.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "border": {
+                            "width": 0.0,
+                            "color": "#000000",
+                            "style": "solid",
+                            "radius": 24.0
+                          },
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "background": {
+                            "kind": "solid",
+                            "color": "var(--pd-tint)"
+                          },
+                          "shadows": [],
+                          "flow": {
+                            "width": {
+                              "fixed": 48.0
+                            },
+                            "height": {
+                              "fixed": 48.0
+                            }
+                          },
+                          "type": "container",
+                          "layout": "row",
+                          "cols": 12,
+                          "gutter": 16.0,
+                          "padding": 0.0,
+                          "children": [
+                            {
+                              "id": "theme-5023a165-7f64-45c3-aa72-f95298220d53",
+                              "name": "Item 2 number",
+                              "position": {
+                                "x": 0.0,
+                                "y": 0.0
+                              },
+                              "size": {
+                                "width": 400.0,
+                                "height": 24.0
+                              },
+                              "rotation": 0.0,
+                              "flipH": false,
+                              "flipV": false,
+                              "opacity": 1.0,
+                              "locked": false,
+                              "visible": true,
+                              "layerOrder": 0,
+                              "states": [],
+                              "initialState": "normal",
+                              "motionPaths": [],
+                              "shadows": [],
+                              "flow": {
+                                "width": "fill",
+                                "height": "hug"
+                              },
+                              "type": "text",
+                              "content": {
+                                "en": "<p>2</p>"
+                              },
+                              "style": {
+                                "fontFamily": "var(--pd-font-body)",
+                                "fontSize": 20.0,
+                                "fontWeight": "800",
+                                "fontStyle": "normal",
+                                "color": "var(--pd-deep)",
+                                "textAlign": "center",
+                                "verticalAlign": "top",
+                                "lineHeight": 1.0,
+                                "letterSpacing": 0.0,
+                                "textDecoration": "none",
+                                "textTransform": "none"
+                              }
+                            }
+                          ],
+                          "gap": 0.0,
+                          "align": "center",
+                          "justify": "center"
+                        },
+                        {
+                          "id": "text-9d18be4c-eaea-42a4-8986-89a06116c57c",
+                          "name": "Item 2 title",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 25.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Don't: Copy Locally</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-heading)",
+                            "fontSize": 20.0,
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-ink)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.25,
+                            "letterSpacing": -0.2,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        },
+                        {
+                          "id": "text-36f41507-ac0f-48d5-857b-cf684aadc957",
+                          "name": "Item 2 body",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Never export customer CSVs to personal laptops or unapproved AI tools.</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 15.0,
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-body)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.55,
+                            "letterSpacing": 0.0,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 12.0,
+                      "paddingSides": {
+                        "top": 24.0,
+                        "right": 24.0,
+                        "bottom": 24.0,
+                        "left": 24.0
+                      }
+                    }
+                  ],
+                  "gap": 18.0,
+                  "paddingSides": {
+                    "top": 12.0,
+                    "right": 0.0,
+                    "bottom": 0.0,
+                    "left": 0.0
+                  },
+                  "align": "stretch"
+                }
+              ],
+              "gap": 14.0,
+              "paddingSides": {
+                "top": 52.0,
+                "right": 64.0,
+                "bottom": 52.0,
+                "left": 64.0
+              },
+              "align": "center"
+            }
+          ],
+          "background": {
+            "color": "var(--pd-ground)",
+            "fit": "cover"
+          },
+          "layers": [],
+          "advanceBehavior": "user",
+          "advanceDelayMs": 0,
+          "revisitBehavior": "auto",
+          "triggers": [],
+          "showInMenu": true,
+          "layoutMode": "free",
+          "type": "content"
+        },
+        {
+          "id": "21c26264-7ade-47ad-8218-95415e113d0a",
+          "name": "If You Spot a Leak",
+          "blocks": [
+            {
+              "id": "theme-7601f686-f386-4ff2-a209-de41f2d91940",
+              "name": "Layout: steps",
+              "position": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "size": {
+                "width": 1280.0,
+                "height": 720.0
+              },
+              "rotation": 0.0,
+              "flipH": false,
+              "flipV": false,
+              "opacity": 1.0,
+              "locked": false,
+              "visible": true,
+              "layerOrder": 0,
+              "states": [],
+              "initialState": "normal",
+              "motionPaths": [],
+              "shadows": [],
+              "flow": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "type": "container",
+              "layout": "column",
+              "cols": 12,
+              "gutter": 16.0,
+              "padding": 0.0,
+              "children": [
+                {
+                  "id": "theme-38b01f6e-db2c-47af-b718-39dc4cd7e6ba",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 200.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "border": {
+                    "width": 0.0,
+                    "color": "#000000",
+                    "style": "solid",
+                    "radius": 500.0
+                  },
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "background": {
+                    "kind": "solid",
+                    "color": "var(--pd-tint)"
+                  },
+                  "shadows": [],
+                  "flow": {
+                    "width": "hug",
+                    "height": "hug"
+                  },
+                  "type": "container",
+                  "layout": "row",
+                  "cols": 12,
+                  "gutter": 16.0,
+                  "padding": 0.0,
+                  "children": [
+                    {
+                      "id": "text-bd01a0df-d498-42d9-b16f-ace15e80c1d8",
+                      "name": "Eyebrow",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 24.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "shadows": [],
+                      "flow": {
+                        "width": "hug",
+                        "height": "hug"
+                      },
+                      "type": "text",
+                      "content": {
+                        "en": "<p>Incident Response</p>"
+                      },
+                      "style": {
+                        "fontFamily": "var(--pd-font-body)",
+                        "fontSize": 14.0,
+                        "fontWeight": "700",
+                        "fontStyle": "normal",
+                        "color": "var(--pd-deep)",
+                        "textAlign": "left",
+                        "verticalAlign": "top",
+                        "lineHeight": 1.3,
+                        "letterSpacing": 0.3,
+                        "textDecoration": "none",
+                        "textTransform": "none"
+                      }
+                    }
+                  ],
+                  "gap": 0.0,
+                  "paddingSides": {
+                    "top": 8.0,
+                    "right": 18.0,
+                    "bottom": 8.0,
+                    "left": 18.0
+                  }
+                },
+                {
+                  "id": "text-16a96dc3-7f0b-46ff-ab53-ea4ab20f6e47",
+                  "name": "Title",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 48.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "shadows": [],
+                  "flow": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "type": "text",
+                  "content": {
+                    "en": "<p>If You Spot a Leak</p>"
+                  },
+                  "style": {
+                    "fontFamily": "var(--pd-font-heading)",
+                    "fontSize": 44.0,
+                    "fontWeight": "800",
+                    "fontStyle": "normal",
+                    "color": "var(--pd-ink)",
+                    "textAlign": "center",
+                    "verticalAlign": "top",
+                    "lineHeight": 1.1,
+                    "letterSpacing": -1.2,
+                    "textDecoration": "none",
+                    "textTransform": "none"
+                  }
+                },
+                {
+                  "id": "theme-8d16409f-b12a-416b-9d7a-d00d5d2b5631",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 200.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "shadows": [],
+                  "flow": {
+                    "width": "fill",
+                    "height": "hug"
+                  },
+                  "type": "container",
+                  "layout": "row",
+                  "cols": 12,
+                  "gutter": 16.0,
+                  "padding": 0.0,
+                  "children": [
+                    {
+                      "id": "theme-192da216-c94a-488f-93ab-2fe715dbb986",
+                      "name": "Item 1",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 24.0
+                      },
+                      "shadow": {
+                        "offsetX": 0.0,
+                        "offsetY": 10.0,
+                        "blur": 30.0,
+                        "spread": 0.0,
+                        "color": "rgba(28,27,41,0.08)",
+                        "inset": false
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-surface)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "fill"
+                      },
+                      "type": "container",
+                      "layout": "column",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "theme-8615bdd4-ad82-4eea-8ead-35161e802eb6",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 200.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "border": {
+                            "width": 0.0,
+                            "color": "#000000",
+                            "style": "solid",
+                            "radius": 24.0
+                          },
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "background": {
+                            "kind": "solid",
+                            "color": "var(--pd-tint)"
+                          },
+                          "shadows": [],
+                          "flow": {
+                            "width": {
+                              "fixed": 48.0
+                            },
+                            "height": {
+                              "fixed": 48.0
+                            }
+                          },
+                          "type": "container",
+                          "layout": "row",
+                          "cols": 12,
+                          "gutter": 16.0,
+                          "padding": 0.0,
+                          "children": [
+                            {
+                              "id": "theme-afd83ad7-f931-46a3-b469-87f9c4b7a414",
+                              "name": "Item 1 number",
+                              "position": {
+                                "x": 0.0,
+                                "y": 0.0
+                              },
+                              "size": {
+                                "width": 400.0,
+                                "height": 24.0
+                              },
+                              "rotation": 0.0,
+                              "flipH": false,
+                              "flipV": false,
+                              "opacity": 1.0,
+                              "locked": false,
+                              "visible": true,
+                              "layerOrder": 0,
+                              "states": [],
+                              "initialState": "normal",
+                              "motionPaths": [],
+                              "shadows": [],
+                              "flow": {
+                                "width": "fill",
+                                "height": "hug"
+                              },
+                              "type": "text",
+                              "content": {
+                                "en": "<p>1</p>"
+                              },
+                              "style": {
+                                "fontFamily": "var(--pd-font-body)",
+                                "fontSize": 20.0,
+                                "fontWeight": "800",
+                                "fontStyle": "normal",
+                                "color": "var(--pd-deep)",
+                                "textAlign": "center",
+                                "verticalAlign": "top",
+                                "lineHeight": 1.0,
+                                "letterSpacing": 0.0,
+                                "textDecoration": "none",
+                                "textTransform": "none"
+                              }
+                            }
+                          ],
+                          "gap": 0.0,
+                          "align": "center",
+                          "justify": "center"
+                        },
+                        {
+                          "id": "text-73f7a8e5-afbf-4562-ac06-8d505c0546a4",
+                          "name": "Item 1 title",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 25.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Stop &amp; Contain</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-heading)",
+                            "fontSize": 20.0,
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-ink)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.25,
+                            "letterSpacing": -0.2,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        },
+                        {
+                          "id": "text-449b055e-1ba5-46f0-8fa1-093b8171fa03",
+                          "name": "Item 1 body",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Do not forward or delete evidence.</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 15.0,
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-body)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.55,
+                            "letterSpacing": 0.0,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 12.0,
+                      "paddingSides": {
+                        "top": 24.0,
+                        "right": 24.0,
+                        "bottom": 24.0,
+                        "left": 24.0
+                      }
+                    },
+                    {
+                      "id": "theme-ed4831a6-74db-4be3-8135-f59378a34b0b",
+                      "name": "Item 2",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 24.0
+                      },
+                      "shadow": {
+                        "offsetX": 0.0,
+                        "offsetY": 10.0,
+                        "blur": 30.0,
+                        "spread": 0.0,
+                        "color": "rgba(28,27,41,0.08)",
+                        "inset": false
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-surface)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "fill"
+                      },
+                      "type": "container",
+                      "layout": "column",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "theme-807e3ac9-93f9-4a46-8cc9-447675cef944",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 200.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "border": {
+                            "width": 0.0,
+                            "color": "#000000",
+                            "style": "solid",
+                            "radius": 24.0
+                          },
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "background": {
+                            "kind": "solid",
+                            "color": "var(--pd-tint)"
+                          },
+                          "shadows": [],
+                          "flow": {
+                            "width": {
+                              "fixed": 48.0
+                            },
+                            "height": {
+                              "fixed": 48.0
+                            }
+                          },
+                          "type": "container",
+                          "layout": "row",
+                          "cols": 12,
+                          "gutter": 16.0,
+                          "padding": 0.0,
+                          "children": [
+                            {
+                              "id": "theme-21251016-ce08-4ca1-a2d6-d6d0df4821b8",
+                              "name": "Item 2 number",
+                              "position": {
+                                "x": 0.0,
+                                "y": 0.0
+                              },
+                              "size": {
+                                "width": 400.0,
+                                "height": 24.0
+                              },
+                              "rotation": 0.0,
+                              "flipH": false,
+                              "flipV": false,
+                              "opacity": 1.0,
+                              "locked": false,
+                              "visible": true,
+                              "layerOrder": 0,
+                              "states": [],
+                              "initialState": "normal",
+                              "motionPaths": [],
+                              "shadows": [],
+                              "flow": {
+                                "width": "fill",
+                                "height": "hug"
+                              },
+                              "type": "text",
+                              "content": {
+                                "en": "<p>2</p>"
+                              },
+                              "style": {
+                                "fontFamily": "var(--pd-font-body)",
+                                "fontSize": 20.0,
+                                "fontWeight": "800",
+                                "fontStyle": "normal",
+                                "color": "var(--pd-deep)",
+                                "textAlign": "center",
+                                "verticalAlign": "top",
+                                "lineHeight": 1.0,
+                                "letterSpacing": 0.0,
+                                "textDecoration": "none",
+                                "textTransform": "none"
+                              }
+                            }
+                          ],
+                          "gap": 0.0,
+                          "align": "center",
+                          "justify": "center"
+                        },
+                        {
+                          "id": "text-f0c1470a-1caf-41bf-a03f-0a8c9bdc3ff9",
+                          "name": "Item 2 title",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 25.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Report Immediately</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-heading)",
+                            "fontSize": 20.0,
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-ink)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.25,
+                            "letterSpacing": -0.2,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        },
+                        {
+                          "id": "text-61e82671-c5ae-458a-8a12-f5d766c64673",
+                          "name": "Item 2 body",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Notify Security within 15 minutes.</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 15.0,
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-body)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.55,
+                            "letterSpacing": 0.0,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 12.0,
+                      "paddingSides": {
+                        "top": 24.0,
+                        "right": 24.0,
+                        "bottom": 24.0,
+                        "left": 24.0
+                      }
+                    },
+                    {
+                      "id": "theme-0cca8330-3026-47f1-9bf5-69a641f9c041",
+                      "name": "Item 3",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 24.0
+                      },
+                      "shadow": {
+                        "offsetX": 0.0,
+                        "offsetY": 10.0,
+                        "blur": 30.0,
+                        "spread": 0.0,
+                        "color": "rgba(28,27,41,0.08)",
+                        "inset": false
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-surface)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "fill"
+                      },
+                      "type": "container",
+                      "layout": "column",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "theme-92a7e11d-f055-422f-a34f-334a02d33db4",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 200.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "border": {
+                            "width": 0.0,
+                            "color": "#000000",
+                            "style": "solid",
+                            "radius": 24.0
+                          },
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "background": {
+                            "kind": "solid",
+                            "color": "var(--pd-tint)"
+                          },
+                          "shadows": [],
+                          "flow": {
+                            "width": {
+                              "fixed": 48.0
+                            },
+                            "height": {
+                              "fixed": 48.0
+                            }
+                          },
+                          "type": "container",
+                          "layout": "row",
+                          "cols": 12,
+                          "gutter": 16.0,
+                          "padding": 0.0,
+                          "children": [
+                            {
+                              "id": "theme-81d6e399-3061-4a74-9234-fc82dfaccb2b",
+                              "name": "Item 3 number",
+                              "position": {
+                                "x": 0.0,
+                                "y": 0.0
+                              },
+                              "size": {
+                                "width": 400.0,
+                                "height": 24.0
+                              },
+                              "rotation": 0.0,
+                              "flipH": false,
+                              "flipV": false,
+                              "opacity": 1.0,
+                              "locked": false,
+                              "visible": true,
+                              "layerOrder": 0,
+                              "states": [],
+                              "initialState": "normal",
+                              "motionPaths": [],
+                              "shadows": [],
+                              "flow": {
+                                "width": "fill",
+                                "height": "hug"
+                              },
+                              "type": "text",
+                              "content": {
+                                "en": "<p>3</p>"
+                              },
+                              "style": {
+                                "fontFamily": "var(--pd-font-body)",
+                                "fontSize": 20.0,
+                                "fontWeight": "800",
+                                "fontStyle": "normal",
+                                "color": "var(--pd-deep)",
+                                "textAlign": "center",
+                                "verticalAlign": "top",
+                                "lineHeight": 1.0,
+                                "letterSpacing": 0.0,
+                                "textDecoration": "none",
+                                "textTransform": "none"
+                              }
+                            }
+                          ],
+                          "gap": 0.0,
+                          "align": "center",
+                          "justify": "center"
+                        },
+                        {
+                          "id": "text-e3cc81e8-c898-4f94-8992-86c787de24fe",
+                          "name": "Item 3 title",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 25.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Document Facts</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-heading)",
+                            "fontSize": 20.0,
+                            "fontWeight": "800",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-ink)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.25,
+                            "letterSpacing": -0.2,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        },
+                        {
+                          "id": "text-f05deea6-05da-4901-9ef2-1a4e743e526f",
+                          "name": "Item 3 body",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "fill",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Record what happened and when.</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 15.0,
+                            "fontWeight": "400",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-body)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.55,
+                            "letterSpacing": 0.0,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 12.0,
+                      "paddingSides": {
+                        "top": 24.0,
+                        "right": 24.0,
+                        "bottom": 24.0,
+                        "left": 24.0
+                      }
+                    }
+                  ],
+                  "gap": 18.0,
+                  "paddingSides": {
+                    "top": 12.0,
+                    "right": 0.0,
+                    "bottom": 0.0,
+                    "left": 0.0
+                  },
+                  "align": "stretch"
+                }
+              ],
+              "gap": 14.0,
+              "paddingSides": {
+                "top": 52.0,
+                "right": 64.0,
+                "bottom": 52.0,
+                "left": 64.0
+              },
+              "align": "center"
+            }
+          ],
+          "background": {
+            "color": "var(--pd-ground)",
+            "fit": "cover"
+          },
+          "layers": [],
+          "advanceBehavior": "user",
+          "advanceDelayMs": 0,
+          "revisitBehavior": "auto",
+          "triggers": [],
+          "showInMenu": true,
+          "layoutMode": "free",
+          "type": "content"
+        },
+        {
+          "id": "afde0af4-01a4-4169-b836-b3b7d7492b8f",
+          "name": "Question 1",
+          "blocks": [
+            {
+              "id": "theme-beae9e00-96cd-45ec-858f-d7a12eefec7b",
+              "name": "Layout: quiz",
+              "position": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "size": {
+                "width": 1280.0,
+                "height": 720.0
+              },
+              "rotation": 0.0,
+              "flipH": false,
+              "flipV": false,
+              "opacity": 1.0,
+              "locked": false,
+              "visible": true,
+              "layerOrder": 0,
+              "states": [],
+              "initialState": "normal",
+              "motionPaths": [],
+              "shadows": [],
+              "flow": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "type": "container",
+              "layout": "column",
+              "cols": 12,
+              "gutter": 16.0,
+              "padding": 0.0,
+              "children": [
+                {
+                  "id": "theme-e7bcfa39-2b9e-40e6-b4f7-18c3bce3c3b9",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 200.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "border": {
+                    "width": 0.0,
+                    "color": "#000000",
+                    "style": "solid",
+                    "radius": 28.0
+                  },
+                  "shadow": {
+                    "offsetX": 0.0,
+                    "offsetY": 10.0,
+                    "blur": 30.0,
+                    "spread": 0.0,
+                    "color": "rgba(28,27,41,0.08)",
+                    "inset": false
+                  },
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "background": {
+                    "kind": "solid",
+                    "color": "var(--pd-surface)"
+                  },
+                  "shadows": [],
+                  "flow": {
+                    "width": {
+                      "fixed": 900.0
+                    },
+                    "height": "hug"
+                  },
+                  "type": "container",
+                  "layout": "column",
+                  "cols": 12,
+                  "gutter": 16.0,
+                  "padding": 0.0,
+                  "children": [
+                    {
+                      "id": "theme-e37cc78d-3feb-4a54-8e4c-dc92ea9a694e",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 500.0
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-tint)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "hug",
+                        "height": "hug"
+                      },
+                      "type": "container",
+                      "layout": "row",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "text-55ca1463-1826-4308-921e-3ece80db6f05",
+                          "name": "Eyebrow",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "hug",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Quiz</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 14.0,
+                            "fontWeight": "700",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-deep)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.3,
+                            "letterSpacing": 0.3,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 0.0,
+                      "paddingSides": {
+                        "top": 8.0,
+                        "right": 18.0,
+                        "bottom": 8.0,
+                        "left": 18.0
+                      }
+                    },
+                    {
+                      "id": "text-0c72247f-0d09-41ee-838d-baab9cafc7f1",
+                      "name": "Title",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 42.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "type": "text",
+                      "content": {
+                        "en": "<p>Question 1</p>"
+                      },
+                      "style": {
+                        "fontFamily": "var(--pd-font-heading)",
+                        "fontSize": 38.0,
+                        "fontWeight": "800",
+                        "fontStyle": "normal",
+                        "color": "var(--pd-ink)",
+                        "textAlign": "center",
+                        "verticalAlign": "top",
+                        "lineHeight": 1.1,
+                        "letterSpacing": -1.0,
+                        "textDecoration": "none",
+                        "textTransform": "none"
+                      }
+                    },
+                    {
+                      "id": "text-b910a007-9d9f-4ddf-996c-86c2c84d2910",
+                      "name": "Lead",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 27.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "type": "text",
+                      "content": {
+                        "en": "<p>Choose your answer, then check it.</p>"
+                      },
+                      "style": {
+                        "fontFamily": "var(--pd-font-body)",
+                        "fontSize": 18.0,
+                        "fontWeight": "400",
+                        "fontStyle": "normal",
+                        "color": "var(--pd-body)",
+                        "textAlign": "center",
+                        "verticalAlign": "top",
+                        "lineHeight": 1.5,
+                        "letterSpacing": 0.0,
+                        "textDecoration": "none",
+                        "textTransform": "none"
+                      }
+                    }
+                  ],
+                  "gap": 12.0,
+                  "paddingSides": {
+                    "top": 32.0,
+                    "right": 48.0,
+                    "bottom": 32.0,
+                    "left": 48.0
+                  },
+                  "align": "center"
+                }
+              ],
+              "gap": 0.0,
+              "paddingSides": {
+                "top": 48.0,
+                "right": 48.0,
+                "bottom": 48.0,
+                "left": 48.0
+              },
+              "align": "center",
+              "justify": "center"
+            }
+          ],
+          "background": {
+            "color": "var(--pd-ground)",
+            "fit": "cover"
+          },
+          "layers": [],
+          "advanceBehavior": "user",
+          "advanceDelayMs": 0,
+          "revisitBehavior": "auto",
+          "triggers": [],
+          "showInMenu": true,
+          "layoutMode": "free",
+          "type": "quiz",
+          "question": {
+            "id": "ddb80881-c70d-4bc1-a402-97307b7b1f6e",
+            "prompt": {
+              "en": "What should you do first if you suspect a data leak?"
+            },
+            "points": 10.0,
+            "incorrectPoints": 0.0,
+            "type": "multiple-choice",
+            "choices": [
+              {
+                "id": "8d801685-498b-432d-9de7-040e0aab13ed",
+                "text": {
+                  "en": "Contain and report to Security immediately"
+                },
+                "correct": true
+              },
+              {
+                "id": "cae119a5-97ff-4c60-b5b8-cb8194dd831c",
+                "text": {
+                  "en": "Ignore it until tomorrow"
+                },
+                "correct": false
+              },
+              {
+                "id": "62c0f10f-ca1a-4339-8763-35f2696231a0",
+                "text": {
+                  "en": "Delete all logs"
+                },
+                "correct": false
+              }
+            ],
+            "allowMultiple": false
+          }
+        },
+        {
+          "id": "34e57a36-8eaa-426f-b623-55e96eecc3e4",
+          "name": "Question 2",
+          "blocks": [
+            {
+              "id": "theme-33c51e83-f3b0-415d-bf9a-d6b9c56702c8",
+              "name": "Layout: quiz",
+              "position": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "size": {
+                "width": 1280.0,
+                "height": 720.0
+              },
+              "rotation": 0.0,
+              "flipH": false,
+              "flipV": false,
+              "opacity": 1.0,
+              "locked": false,
+              "visible": true,
+              "layerOrder": 0,
+              "states": [],
+              "initialState": "normal",
+              "motionPaths": [],
+              "shadows": [],
+              "flow": {
+                "width": "fill",
+                "height": "hug"
+              },
+              "type": "container",
+              "layout": "column",
+              "cols": 12,
+              "gutter": 16.0,
+              "padding": 0.0,
+              "children": [
+                {
+                  "id": "theme-f899b463-cfe7-4065-b73b-a29a73bb7726",
+                  "position": {
+                    "x": 0.0,
+                    "y": 0.0
+                  },
+                  "size": {
+                    "width": 400.0,
+                    "height": 200.0
+                  },
+                  "rotation": 0.0,
+                  "flipH": false,
+                  "flipV": false,
+                  "opacity": 1.0,
+                  "locked": false,
+                  "visible": true,
+                  "border": {
+                    "width": 0.0,
+                    "color": "#000000",
+                    "style": "solid",
+                    "radius": 28.0
+                  },
+                  "shadow": {
+                    "offsetX": 0.0,
+                    "offsetY": 10.0,
+                    "blur": 30.0,
+                    "spread": 0.0,
+                    "color": "rgba(28,27,41,0.08)",
+                    "inset": false
+                  },
+                  "layerOrder": 0,
+                  "states": [],
+                  "initialState": "normal",
+                  "motionPaths": [],
+                  "background": {
+                    "kind": "solid",
+                    "color": "var(--pd-surface)"
+                  },
+                  "shadows": [],
+                  "flow": {
+                    "width": {
+                      "fixed": 900.0
+                    },
+                    "height": "hug"
+                  },
+                  "type": "container",
+                  "layout": "column",
+                  "cols": 12,
+                  "gutter": 16.0,
+                  "padding": 0.0,
+                  "children": [
+                    {
+                      "id": "theme-86739d14-efad-419f-8ea2-6f5b240d1d1a",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 200.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "border": {
+                        "width": 0.0,
+                        "color": "#000000",
+                        "style": "solid",
+                        "radius": 500.0
+                      },
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "background": {
+                        "kind": "solid",
+                        "color": "var(--pd-tint)"
+                      },
+                      "shadows": [],
+                      "flow": {
+                        "width": "hug",
+                        "height": "hug"
+                      },
+                      "type": "container",
+                      "layout": "row",
+                      "cols": 12,
+                      "gutter": 16.0,
+                      "padding": 0.0,
+                      "children": [
+                        {
+                          "id": "text-d1e5eb50-420b-4c96-a8e4-c754e7e62811",
+                          "name": "Eyebrow",
+                          "position": {
+                            "x": 0.0,
+                            "y": 0.0
+                          },
+                          "size": {
+                            "width": 400.0,
+                            "height": 24.0
+                          },
+                          "rotation": 0.0,
+                          "flipH": false,
+                          "flipV": false,
+                          "opacity": 1.0,
+                          "locked": false,
+                          "visible": true,
+                          "layerOrder": 0,
+                          "states": [],
+                          "initialState": "normal",
+                          "motionPaths": [],
+                          "shadows": [],
+                          "flow": {
+                            "width": "hug",
+                            "height": "hug"
+                          },
+                          "type": "text",
+                          "content": {
+                            "en": "<p>Quiz</p>"
+                          },
+                          "style": {
+                            "fontFamily": "var(--pd-font-body)",
+                            "fontSize": 14.0,
+                            "fontWeight": "700",
+                            "fontStyle": "normal",
+                            "color": "var(--pd-deep)",
+                            "textAlign": "left",
+                            "verticalAlign": "top",
+                            "lineHeight": 1.3,
+                            "letterSpacing": 0.3,
+                            "textDecoration": "none",
+                            "textTransform": "none"
+                          }
+                        }
+                      ],
+                      "gap": 0.0,
+                      "paddingSides": {
+                        "top": 8.0,
+                        "right": 18.0,
+                        "bottom": 8.0,
+                        "left": 18.0
+                      }
+                    },
+                    {
+                      "id": "text-00f3f9a5-621b-42ae-b440-0a991959d839",
+                      "name": "Title",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 42.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "type": "text",
+                      "content": {
+                        "en": "<p>Question 2</p>"
+                      },
+                      "style": {
+                        "fontFamily": "var(--pd-font-heading)",
+                        "fontSize": 38.0,
+                        "fontWeight": "800",
+                        "fontStyle": "normal",
+                        "color": "var(--pd-ink)",
+                        "textAlign": "center",
+                        "verticalAlign": "top",
+                        "lineHeight": 1.1,
+                        "letterSpacing": -1.0,
+                        "textDecoration": "none",
+                        "textTransform": "none"
+                      }
+                    },
+                    {
+                      "id": "text-e25dd9b3-41db-404e-8067-889ae0d71a6a",
+                      "name": "Lead",
+                      "position": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "size": {
+                        "width": 400.0,
+                        "height": 27.0
+                      },
+                      "rotation": 0.0,
+                      "flipH": false,
+                      "flipV": false,
+                      "opacity": 1.0,
+                      "locked": false,
+                      "visible": true,
+                      "layerOrder": 0,
+                      "states": [],
+                      "initialState": "normal",
+                      "motionPaths": [],
+                      "shadows": [],
+                      "flow": {
+                        "width": "fill",
+                        "height": "hug"
+                      },
+                      "type": "text",
+                      "content": {
+                        "en": "<p>Choose your answer, then check it.</p>"
+                      },
+                      "style": {
+                        "fontFamily": "var(--pd-font-body)",
+                        "fontSize": 18.0,
+                        "fontWeight": "400",
+                        "fontStyle": "normal",
+                        "color": "var(--pd-body)",
+                        "textAlign": "center",
+                        "verticalAlign": "top",
+                        "lineHeight": 1.5,
+                        "letterSpacing": 0.0,
+                        "textDecoration": "none",
+                        "textTransform": "none"
+                      }
+                    }
+                  ],
+                  "gap": 12.0,
+                  "paddingSides": {
+                    "top": 32.0,
+                    "right": 48.0,
+                    "bottom": 32.0,
+                    "left": 48.0
+                  },
+                  "align": "center"
+                }
+              ],
+              "gap": 0.0,
+              "paddingSides": {
+                "top": 48.0,
+                "right": 48.0,
+                "bottom": 48.0,
+                "left": 48.0
+              },
+              "align": "center",
+              "justify": "center"
+            }
+          ],
+          "background": {
+            "color": "var(--pd-ground)",
+            "fit": "cover"
+          },
+          "layers": [],
+          "advanceBehavior": "user",
+          "advanceDelayMs": 0,
+          "revisitBehavior": "auto",
+          "triggers": [],
+          "showInMenu": true,
+          "layoutMode": "free",
+          "type": "quiz",
+          "question": {
+            "id": "16e62f57-b991-41f8-b8e6-6edb2ec2db3b",
+            "prompt": {
+              "en": "It is safe to upload raw customer records to unapproved public tools."
+            },
+            "points": 10.0,
+            "incorrectPoints": 0.0,
+            "type": "true-false",
+            "correctAnswer": false
+          }
+        }
+      ],
+      "locked": false
+    }
+  ],
+  "variables": [],
+  "fonts": {
+    "0d5b2e4b-2045-573f-85b1-3c7865d476c7": {
+      "id": "0d5b2e4b-2045-573f-85b1-3c7865d476c7",
+      "family": "Plus Jakarta Sans",
+      "source": "uploaded",
+      "weights": [
+        "400",
+        "500",
+        "600",
+        "700",
+        "800"
+      ],
+      "italic": false,
+      "url": "media/crimson-executive-PlusJakartaSans.woff2",
+      "fallback": "system-ui, sans-serif"
+    }
+  },
+  "branchingPaths": [],
+  "slideMasters": [],
+  "components": [],
+  "characters": []
+}
